@@ -1,0 +1,7 @@
+Sample,Window,N,Mean CAR,Median CAR,% Positive,Patell Z,Patell p-val,BMP Z,BMP p-val,Wilcoxon p-val
+Complete Usable-Return Sample,"[-1,1]",11,-0.8291%,-0.8219%,36.4%,-0.503,0.6146,-0.979,0.3274,0.3652
+Complete Usable-Return Sample,"[-3,3]",11,-0.7196%,-1.4983%,45.5%,-0.051,0.9594,-0.07,0.9439,0.5771
+Complete Usable-Return Sample,"[-5,5]",11,0.3079%,-1.2758%,36.4%,0.551,0.5816,0.579,0.5624,0.9658
+Clean Non-Confounded Sample,"[-1,1]",9,-0.6484%,-0.8219%,44.4%,-0.261,0.7941,-0.51,0.6101,0.5703
+Clean Non-Confounded Sample,"[-3,3]",9,0.0193%,1.8212%,55.6%,0.42,0.6747,0.59,0.5552,1.0
+Clean Non-Confounded Sample,"[-5,5]",9,-0.0641%,-1.2758%,33.3%,0.434,0.6646,0.549,0.583,0.8203

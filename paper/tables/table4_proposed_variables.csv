@@ -1,0 +1,9 @@
+Variable Name,Metric Type,Formula / Proxy,Data Source
+revenue_growth,Outcome,Quarter-over-quarter percentage change in total revenue,Compustat Quarterly (REVTQ)
+operating_margin,Outcome,Operating Income Before Depreciation / Total Revenue,Compustat Quarterly (OIBDPQ / REVTQ)
+sales_efficiency,Outcome,Total Revenue / Sales & Marketing Expenses,Compustat Quarterly (REVTQ / XSGAQ)
+tobins_q,Outcome,(Market Cap + Total Liabilities) / Total Assets,Compustat/CRSP (PRCCQ*CSHOQ + LTQ / ATQ)
+csm_adopted,Treatment,"Binary indicator: 1 for adopter post-announcement, 0 otherwise",Verified Strategic Announcements
+firm_size,Covariate,Natural logarithm of Total Assets,Compustat Quarterly (ATQ)
+leverage,Covariate,Total Liabilities / Total Assets,Compustat Quarterly (LTQ / ATQ)
+cso_index,NLP Measure,Term frequency of customer success & retention terms in Form 10-K,SEC EDGAR Annual Reports
